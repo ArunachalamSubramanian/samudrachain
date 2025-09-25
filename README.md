@@ -1,0 +1,2 @@
+# samudrachain
+this for smartindiahackthon
